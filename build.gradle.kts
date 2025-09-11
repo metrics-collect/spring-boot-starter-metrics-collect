@@ -11,8 +11,8 @@ repositories {
 
 dependencies {
     testImplementation(kotlin("test"))
-    implementation("org.springframework:spring-core:6.2.10")
-    implementation("org.springframework.boot:spring-boot-autoconfigure:3.5.5")
+    implementation("org.springframework.boot:spring-boot-starter-web:3.5.5")
+    implementation("org.springframework.boot:spring-boot-starter-actuator:3.5.5")
 }
 
 tasks.test {
